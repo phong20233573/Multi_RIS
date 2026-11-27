@@ -1,0 +1,4 @@
+SNR_dB,Selected_M,Selection,PER,Throughput_bit_per_symbol,Throughput_bps,AMC_PER_ok
+0.0,,NO_VALID_MODULATION,,0.0,0.0,False
+2.0,,NO_VALID_MODULATION,,0.0,0.0,False
+4.0,,NO_VALID_MODULATION,,0.0,0.0,False

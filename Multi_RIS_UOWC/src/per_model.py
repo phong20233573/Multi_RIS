@@ -29,8 +29,7 @@ from scipy.special import erfc
 from scipy import stats
 from scipy.optimize import brentq
 
-# The PHY simulator uses y = h*x + n with E[x**2] = 1 and
-# n ~ N(0, 0.5). Therefore gamma = h**2 is Es/N0.
+
 AWGN_VARIANCE = 0.5
 
 

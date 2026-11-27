@@ -131,7 +131,7 @@ def _ir_attempt(h, M, codeword, received, erasures, indices, rng):
     return step
 
 
-def simulate_irharq(h_stream, rs, theta_db, M_max, N, rng):
+def simulate_irharq(h_stream, rs, theta_db, M_max, N, rng, M_fixed=None):
     """Single-stream IR-HARQ using one RS mother codeword."""
     n, k, s = _validate_rs(rs)
     codec = create_codec(n, k, s)
@@ -151,7 +151,7 @@ def simulate_irharq(h_stream, rs, theta_db, M_max, N, rng):
                 "payload": payload,
                 "received": np.zeros(n, dtype=np.uint8),
                 "erasures": set(range(k, n)),
-                "M": _select_M(h * h, theta_db, None),
+                "M": _select_M(h * h, theta_db, M_fixed),
                 "attempt": 1,
                 "symbols": 0.0,
             }

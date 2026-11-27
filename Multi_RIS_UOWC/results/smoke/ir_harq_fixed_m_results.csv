@@ -1,0 +1,13 @@
+SNR_dB,M,ACK_packets,Dropped_packets,PER,Total_symbols,Throughput_bit_per_symbol,Throughput_bps,QoS_1e-2,AMC_PER_ok
+0.0,2,0,100,1.0,204000.0,0.0,0.0,False,False
+0.0,4,0,100,1.0,102000.0,0.0,0.0,False,False
+0.0,8,0,100,1.0,68200.0,0.0,0.0,False,False
+0.0,16,0,100,1.0,51000.0,0.0,0.0,False,False
+2.0,2,0,100,1.0,204000.0,0.0,0.0,False,False
+2.0,4,0,100,1.0,102000.0,0.0,0.0,False,False
+2.0,8,0,100,1.0,68200.0,0.0,0.0,False,False
+2.0,16,0,100,1.0,51000.0,0.0,0.0,False,False
+4.0,2,0,100,1.0,204000.0,0.0,0.0,False,False
+4.0,4,0,100,1.0,102000.0,0.0,0.0,False,False
+4.0,8,0,100,1.0,68200.0,0.0,0.0,False,False
+4.0,16,0,100,1.0,51000.0,0.0,0.0,False,False
