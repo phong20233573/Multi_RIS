@@ -1,0 +1,270 @@
+Packet generation and RS encoding complete.
+Starting M=2-PAM at SNR_i=0.0 dB
+    packets processed: 100,000/100,000
+SNR_i= 0.0 dB (linear=1) | M= 2 | failed=100000/100000 | PER=1
+Starting M=2-PAM at SNR_i=0.5 dB
+    packets processed: 100,000/100,000
+SNR_i= 0.5 dB (linear=1.12202) | M= 2 | failed=100000/100000 | PER=1
+Starting M=2-PAM at SNR_i=1.0 dB
+    packets processed: 100,000/100,000
+SNR_i= 1.0 dB (linear=1.25893) | M= 2 | failed=100000/100000 | PER=1
+Starting M=2-PAM at SNR_i=1.5 dB
+    packets processed: 100,000/100,000
+SNR_i= 1.5 dB (linear=1.41254) | M= 2 | failed=100000/100000 | PER=1
+Starting M=2-PAM at SNR_i=2.0 dB
+    packets processed: 100,000/100,000
+SNR_i= 2.0 dB (linear=1.58489) | M= 2 | failed=100000/100000 | PER=1
+Starting M=2-PAM at SNR_i=2.5 dB
+    packets processed: 100,000/100,000
+SNR_i= 2.5 dB (linear=1.77828) | M= 2 | failed=100000/100000 | PER=1
+Starting M=2-PAM at SNR_i=3.0 dB
+    packets processed: 100,000/100,000
+SNR_i= 3.0 dB (linear=1.99526) | M= 2 | failed=100000/100000 | PER=1
+Starting M=2-PAM at SNR_i=3.5 dB
+    packets processed: 100,000/100,000
+SNR_i= 3.5 dB (linear=2.23872) | M= 2 | failed=100000/100000 | PER=1
+Starting M=2-PAM at SNR_i=4.0 dB
+    packets processed: 100,000/100,000
+SNR_i= 4.0 dB (linear=2.51189) | M= 2 | failed=100000/100000 | PER=1
+Starting M=2-PAM at SNR_i=4.5 dB
+    packets processed: 100,000/100,000
+SNR_i= 4.5 dB (linear=2.81838) | M= 2 | failed=100000/100000 | PER=1
+Starting M=2-PAM at SNR_i=5.0 dB
+    packets processed: 100,000/100,000
+SNR_i= 5.0 dB (linear=3.16228) | M= 2 | failed=100000/100000 | PER=1
+Starting M=2-PAM at SNR_i=5.5 dB
+    packets processed: 100,000/100,000
+SNR_i= 5.5 dB (linear=3.54813) | M= 2 | failed=100000/100000 | PER=1
+Starting M=2-PAM at SNR_i=6.0 dB
+    packets processed: 100,000/100,000
+SNR_i= 6.0 dB (linear=3.98107) | M= 2 | failed=100000/100000 | PER=1
+Starting M=2-PAM at SNR_i=6.5 dB
+    packets processed: 100,000/100,000
+SNR_i= 6.5 dB (linear=4.46684) | M= 2 | failed=99963/100000 | PER=0.99963
+Starting M=2-PAM at SNR_i=7.0 dB
+    packets processed: 100,000/100,000
+SNR_i= 7.0 dB (linear=5.01187) | M= 2 | failed=96212/100000 | PER=0.96212
+Starting M=2-PAM at SNR_i=7.5 dB
+    packets processed: 100,000/100,000
+SNR_i= 7.5 dB (linear=5.62341) | M= 2 | failed=58764/100000 | PER=0.58764
+Starting M=2-PAM at SNR_i=8.0 dB
+    packets processed: 100,000/100,000
+SNR_i= 8.0 dB (linear=6.30957) | M= 2 | failed=9668/100000 | PER=0.09668
+Starting M=2-PAM at SNR_i=8.5 dB
+    packets processed: 100,000/100,000
+SNR_i= 8.5 dB (linear=7.07946) | M= 2 | failed=246/100000 | PER=0.00246
+Starting M=2-PAM at SNR_i=9.0 dB
+    packets processed: 100,000/100,000
+SNR_i= 9.0 dB (linear=7.94328) | M= 2 | failed=0/100000 | PER=0
+Stopping 2-PAM: zero failures observed; skipping 42 higher SNR points.
+Starting M=4-PAM at SNR_i=0.0 dB
+    packets processed: 100,000/100,000
+SNR_i= 0.0 dB (linear=1) | M= 4 | failed=100000/100000 | PER=1
+Starting M=4-PAM at SNR_i=0.5 dB
+    packets processed: 100,000/100,000
+SNR_i= 0.5 dB (linear=1.12202) | M= 4 | failed=100000/100000 | PER=1
+Starting M=4-PAM at SNR_i=1.0 dB
+    packets processed: 100,000/100,000
+SNR_i= 1.0 dB (linear=1.25893) | M= 4 | failed=100000/100000 | PER=1
+Starting M=4-PAM at SNR_i=1.5 dB
+    packets processed: 100,000/100,000
+SNR_i= 1.5 dB (linear=1.41254) | M= 4 | failed=100000/100000 | PER=1
+Starting M=4-PAM at SNR_i=2.0 dB
+    packets processed: 100,000/100,000
+SNR_i= 2.0 dB (linear=1.58489) | M= 4 | failed=100000/100000 | PER=1
+Starting M=4-PAM at SNR_i=2.5 dB
+    packets processed: 100,000/100,000
+SNR_i= 2.5 dB (linear=1.77828) | M= 4 | failed=100000/100000 | PER=1
+Starting M=4-PAM at SNR_i=3.0 dB
+    packets processed: 100,000/100,000
+SNR_i= 3.0 dB (linear=1.99526) | M= 4 | failed=100000/100000 | PER=1
+Starting M=4-PAM at SNR_i=3.5 dB
+    packets processed: 100,000/100,000
+SNR_i= 3.5 dB (linear=2.23872) | M= 4 | failed=100000/100000 | PER=1
+Starting M=4-PAM at SNR_i=4.0 dB
+    packets processed: 100,000/100,000
+SNR_i= 4.0 dB (linear=2.51189) | M= 4 | failed=100000/100000 | PER=1
+Starting M=4-PAM at SNR_i=4.5 dB
+    packets processed: 100,000/100,000
+SNR_i= 4.5 dB (linear=2.81838) | M= 4 | failed=100000/100000 | PER=1
+Starting M=4-PAM at SNR_i=5.0 dB
+    packets processed: 100,000/100,000
+SNR_i= 5.0 dB (linear=3.16228) | M= 4 | failed=100000/100000 | PER=1
+Starting M=4-PAM at SNR_i=5.5 dB
+    packets processed: 100,000/100,000
+SNR_i= 5.5 dB (linear=3.54813) | M= 4 | failed=100000/100000 | PER=1
+Starting M=4-PAM at SNR_i=6.0 dB
+    packets processed: 100,000/100,000
+SNR_i= 6.0 dB (linear=3.98107) | M= 4 | failed=100000/100000 | PER=1
+Starting M=4-PAM at SNR_i=6.5 dB
+    packets processed: 100,000/100,000
+SNR_i= 6.5 dB (linear=4.46684) | M= 4 | failed=100000/100000 | PER=1
+Starting M=4-PAM at SNR_i=7.0 dB
+    packets processed: 100,000/100,000
+SNR_i= 7.0 dB (linear=5.01187) | M= 4 | failed=100000/100000 | PER=1
+Starting M=4-PAM at SNR_i=7.5 dB
+    packets processed: 100,000/100,000
+SNR_i= 7.5 dB (linear=5.62341) | M= 4 | failed=100000/100000 | PER=1
+Starting M=4-PAM at SNR_i=8.0 dB
+    packets processed: 100,000/100,000
+SNR_i= 8.0 dB (linear=6.30957) | M= 4 | failed=100000/100000 | PER=1
+Starting M=4-PAM at SNR_i=8.5 dB
+    packets processed: 100,000/100,000
+SNR_i= 8.5 dB (linear=7.07946) | M= 4 | failed=100000/100000 | PER=1
+Starting M=4-PAM at SNR_i=9.0 dB
+    packets processed: 100,000/100,000
+SNR_i= 9.0 dB (linear=7.94328) | M= 4 | failed=100000/100000 | PER=1
+Starting M=4-PAM at SNR_i=9.5 dB
+    packets processed: 100,000/100,000
+SNR_i= 9.5 dB (linear=8.91251) | M= 4 | failed=100000/100000 | PER=1
+Starting M=4-PAM at SNR_i=10.0 dB
+    packets processed: 100,000/100,000
+SNR_i=10.0 dB (linear=10) | M= 4 | failed=100000/100000 | PER=1
+Starting M=4-PAM at SNR_i=10.5 dB
+    packets processed: 100,000/100,000
+SNR_i=10.5 dB (linear=11.2202) | M= 4 | failed=100000/100000 | PER=1
+Starting M=4-PAM at SNR_i=11.0 dB
+    packets processed: 100,000/100,000
+SNR_i=11.0 dB (linear=12.5893) | M= 4 | failed=100000/100000 | PER=1
+Starting M=4-PAM at SNR_i=11.5 dB
+    packets processed: 100,000/100,000
+SNR_i=11.5 dB (linear=14.1254) | M= 4 | failed=100000/100000 | PER=1
+Starting M=4-PAM at SNR_i=12.0 dB
+    packets processed: 100,000/100,000
+SNR_i=12.0 dB (linear=15.8489) | M= 4 | failed=100000/100000 | PER=1
+Starting M=4-PAM at SNR_i=12.5 dB
+    packets processed: 100,000/100,000
+SNR_i=12.5 dB (linear=17.7828) | M= 4 | failed=100000/100000 | PER=1
+Starting M=4-PAM at SNR_i=13.0 dB
+    packets processed: 100,000/100,000
+SNR_i=13.0 dB (linear=19.9526) | M= 4 | failed=100000/100000 | PER=1
+Starting M=4-PAM at SNR_i=13.5 dB
+    packets processed: 100,000/100,000
+SNR_i=13.5 dB (linear=22.3872) | M= 4 | failed=100000/100000 | PER=1
+Starting M=4-PAM at SNR_i=14.0 dB
+    packets processed: 100,000/100,000
+SNR_i=14.0 dB (linear=25.1189) | M= 4 | failed=100000/100000 | PER=1
+Starting M=4-PAM at SNR_i=14.5 dB
+    packets processed: 100,000/100,000
+SNR_i=14.5 dB (linear=28.1838) | M= 4 | failed=99956/100000 | PER=0.99956
+Starting M=4-PAM at SNR_i=15.0 dB
+    packets processed: 100,000/100,000
+SNR_i=15.0 dB (linear=31.6228) | M= 4 | failed=96477/100000 | PER=0.96477
+Starting M=4-PAM at SNR_i=15.5 dB
+    packets processed: 100,000/100,000
+SNR_i=15.5 dB (linear=35.4813) | M= 4 | failed=64081/100000 | PER=0.64081
+Starting M=4-PAM at SNR_i=16.0 dB
+    packets processed: 100,000/100,000
+SNR_i=16.0 dB (linear=39.8107) | M= 4 | failed=14516/100000 | PER=0.14516
+Starting M=4-PAM at SNR_i=16.5 dB
+    packets processed: 100,000/100,000
+SNR_i=16.5 dB (linear=44.6684) | M= 4 | failed=718/100000 | PER=0.00718
+Starting M=4-PAM at SNR_i=17.0 dB
+    packets processed: 100,000/100,000
+SNR_i=17.0 dB (linear=50.1187) | M= 4 | failed=9/100000 | PER=9e-05
+Starting M=4-PAM at SNR_i=17.5 dB
+    packets processed: 100,000/100,000
+SNR_i=17.5 dB (linear=56.2341) | M= 4 | failed=0/100000 | PER=0
+Stopping 4-PAM: zero failures observed; skipping 25 higher SNR points.
+Starting M=8-PAM at SNR_i=0.0 dB
+    packets processed: 100,000/100,000
+SNR_i= 0.0 dB (linear=1) | M= 8 | failed=100000/100000 | PER=1
+Starting M=8-PAM at SNR_i=0.5 dB
+    packets processed: 100,000/100,000
+SNR_i= 0.5 dB (linear=1.12202) | M= 8 | failed=100000/100000 | PER=1
+Starting M=8-PAM at SNR_i=1.0 dB
+    packets processed: 100,000/100,000
+SNR_i= 1.0 dB (linear=1.25893) | M= 8 | failed=100000/100000 | PER=1
+Starting M=8-PAM at SNR_i=1.5 dB
+    packets processed: 100,000/100,000
+SNR_i= 1.5 dB (linear=1.41254) | M= 8 | failed=100000/100000 | PER=1
+Starting M=8-PAM at SNR_i=2.0 dB
+    packets processed: 100,000/100,000
+SNR_i= 2.0 dB (linear=1.58489) | M= 8 | failed=100000/100000 | PER=1
+Starting M=8-PAM at SNR_i=2.5 dB
+    packets processed: 100,000/100,000
+SNR_i= 2.5 dB (linear=1.77828) | M= 8 | failed=100000/100000 | PER=1
+Starting M=8-PAM at SNR_i=3.0 dB
+    packets processed: 100,000/100,000
+SNR_i= 3.0 dB (linear=1.99526) | M= 8 | failed=100000/100000 | PER=1
+Starting M=8-PAM at SNR_i=3.5 dB
+    packets processed: 100,000/100,000
+SNR_i= 3.5 dB (linear=2.23872) | M= 8 | failed=100000/100000 | PER=1
+Starting M=8-PAM at SNR_i=4.0 dB
+    packets processed: 100,000/100,000
+SNR_i= 4.0 dB (linear=2.51189) | M= 8 | failed=100000/100000 | PER=1
+Starting M=8-PAM at SNR_i=4.5 dB
+    packets processed: 100,000/100,000
+SNR_i= 4.5 dB (linear=2.81838) | M= 8 | failed=100000/100000 | PER=1
+Starting M=8-PAM at SNR_i=5.0 dB
+    packets processed: 100,000/100,000
+SNR_i= 5.0 dB (linear=3.16228) | M= 8 | failed=100000/100000 | PER=1
+Starting M=8-PAM at SNR_i=5.5 dB
+    packets processed: 100,000/100,000
+SNR_i= 5.5 dB (linear=3.54813) | M= 8 | failed=100000/100000 | PER=1
+Starting M=8-PAM at SNR_i=6.0 dB
+    packets processed: 100,000/100,000
+SNR_i= 6.0 dB (linear=3.98107) | M= 8 | failed=100000/100000 | PER=1
+Starting M=8-PAM at SNR_i=6.5 dB
+    packets processed: 100,000/100,000
+SNR_i= 6.5 dB (linear=4.46684) | M= 8 | failed=100000/100000 | PER=1
+Starting M=8-PAM at SNR_i=7.0 dB
+    packets processed: 100,000/100,000
+SNR_i= 7.0 dB (linear=5.01187) | M= 8 | failed=100000/100000 | PER=1
+Starting M=8-PAM at SNR_i=7.5 dB
+    packets processed: 100,000/100,000
+SNR_i= 7.5 dB (linear=5.62341) | M= 8 | failed=100000/100000 | PER=1
+Starting M=8-PAM at SNR_i=8.0 dB
+    packets processed: 100,000/100,000
+SNR_i= 8.0 dB (linear=6.30957) | M= 8 | failed=100000/100000 | PER=1
+Starting M=8-PAM at SNR_i=8.5 dB
+    packets processed: 100,000/100,000
+SNR_i= 8.5 dB (linear=7.07946) | M= 8 | failed=100000/100000 | PER=1
+Starting M=8-PAM at SNR_i=9.0 dB
+    packets processed: 100,000/100,000
+SNR_i= 9.0 dB (linear=7.94328) | M= 8 | failed=100000/100000 | PER=1
+Starting M=8-PAM at SNR_i=9.5 dB
+    packets processed: 100,000/100,000
+SNR_i= 9.5 dB (linear=8.91251) | M= 8 | failed=100000/100000 | PER=1
+Starting M=8-PAM at SNR_i=10.0 dB
+    packets processed: 100,000/100,000
+SNR_i=10.0 dB (linear=10) | M= 8 | failed=100000/100000 | PER=1
+Starting M=8-PAM at SNR_i=10.5 dB
+    packets processed: 100,000/100,000
+SNR_i=10.5 dB (linear=11.2202) | M= 8 | failed=100000/100000 | PER=1
+Starting M=8-PAM at SNR_i=11.0 dB
+    packets processed: 100,000/100,000
+SNR_i=11.0 dB (linear=12.5893) | M= 8 | failed=100000/100000 | PER=1
+Starting M=8-PAM at SNR_i=11.5 dB
+    packets processed: 100,000/100,000
+SNR_i=11.5 dB (linear=14.1254) | M= 8 | failed=100000/100000 | PER=1
+Starting M=8-PAM at SNR_i=12.0 dB
+    packets processed: 100,000/100,000
+SNR_i=12.0 dB (linear=15.8489) | M= 8 | failed=100000/100000 | PER=1
+Starting M=8-PAM at SNR_i=12.5 dB
+    packets processed: 100,000/100,000
+SNR_i=12.5 dB (linear=17.7828) | M= 8 | failed=100000/100000 | PER=1
+Starting M=8-PAM at SNR_i=13.0 dB
+    packets processed: 100,000/100,000
+SNR_i=13.0 dB (linear=19.9526) | M= 8 | failed=100000/100000 | PER=1
+Starting M=8-PAM at SNR_i=13.5 dB
+    packets processed: 100,000/100,000
+SNR_i=13.5 dB (linear=22.3872) | M= 8 | failed=100000/100000 | PER=1
+Starting M=8-PAM at SNR_i=14.0 dB
+    packets processed: 100,000/100,000
+SNR_i=14.0 dB (linear=25.1189) | M= 8 | failed=100000/100000 | PER=1
+Starting M=8-PAM at SNR_i=14.5 dB
+    packets processed: 100,000/100,000
+SNR_i=14.5 dB (linear=28.1838) | M= 8 | failed=100000/100000 | PER=1
+Starting M=8-PAM at SNR_i=15.0 dB
+    packets processed: 100,000/100,000
+SNR_i=15.0 dB (linear=31.6228) | M= 8 | failed=100000/100000 | PER=1
+Starting M=8-PAM at SNR_i=15.5 dB
+    packets processed: 100,000/100,000
+SNR_i=15.5 dB (linear=35.4813) | M= 8 | failed=100000/100000 | PER=1
+Starting M=8-PAM at SNR_i=16.0 dB
+    packets processed: 100,000/100,000
+SNR_i=16.0 dB (linear=39.8107) | M= 8 | failed=100000/100000 | PER=1
+Starting M=8-PAM at SNR_i=16.5 dB
+    packets processed: 100,000/100,000
+SNR_i=16.5 dB (linear=44.6684) | M= 8 | failed=100000/100000 | PER=1
